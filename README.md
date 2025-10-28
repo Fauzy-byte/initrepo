@@ -1,0 +1,2 @@
+# initrepo
+latihan managements KPL
